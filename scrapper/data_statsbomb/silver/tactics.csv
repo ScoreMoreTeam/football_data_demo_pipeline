@@ -1,0 +1,1101 @@
+event_id,player_id,position_name
+a345a5e5-36c9-4387-b006-82d9b54b1764,20055,Goalkeeper
+a345a5e5-36c9-4387-b006-82d9b54b1764,6374,Right Back
+a345a5e5-36c9-4387-b006-82d9b54b1764,5506,Right Center Back
+a345a5e5-36c9-4387-b006-82d9b54b1764,5492,Left Center Back
+a345a5e5-36c9-4387-b006-82d9b54b1764,5211,Left Back
+a345a5e5-36c9-4387-b006-82d9b54b1764,3726,Right Midfield
+a345a5e5-36c9-4387-b006-82d9b54b1764,5203,Right Center Midfield
+a345a5e5-36c9-4387-b006-82d9b54b1764,5470,Left Center Midfield
+a345a5e5-36c9-4387-b006-82d9b54b1764,6402,Left Midfield
+a345a5e5-36c9-4387-b006-82d9b54b1764,6379,Center Attacking Midfield
+a345a5e5-36c9-4387-b006-82d9b54b1764,5503,Center Forward
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6654,Goalkeeper
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6663,Right Back
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6648,Right Center Back
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6647,Left Center Back
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6835,Left Back
+8e0587cd-9765-43cb-bcb5-3171b19a0047,5563,Center Defensive Midfield
+8e0587cd-9765-43cb-bcb5-3171b19a0047,20062,Right Center Midfield
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6659,Left Center Midfield
+8e0587cd-9765-43cb-bcb5-3171b19a0047,18867,Right Wing
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6651,Left Wing
+8e0587cd-9765-43cb-bcb5-3171b19a0047,6657,Center Forward
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,20055,Goalkeeper
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,6374,Right Back
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5506,Right Center Back
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5492,Left Center Back
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5211,Left Back
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,6402,Right Midfield
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5470,Right Center Midfield
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5203,Left Center Midfield
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,3726,Left Midfield
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,5503,Center Forward
+055df373-2cdd-4ab9-9e99-b9e12f33acc1,6379,Secondary Striker
+7ce25703-14bd-4436-92b9-e1af1420dc10,6654,Goalkeeper
+7ce25703-14bd-4436-92b9-e1af1420dc10,6663,Right Back
+7ce25703-14bd-4436-92b9-e1af1420dc10,6648,Right Center Back
+7ce25703-14bd-4436-92b9-e1af1420dc10,6647,Left Center Back
+7ce25703-14bd-4436-92b9-e1af1420dc10,6835,Left Back
+7ce25703-14bd-4436-92b9-e1af1420dc10,6836,Center Defensive Midfield
+7ce25703-14bd-4436-92b9-e1af1420dc10,5563,Right Center Midfield
+7ce25703-14bd-4436-92b9-e1af1420dc10,6659,Left Center Midfield
+7ce25703-14bd-4436-92b9-e1af1420dc10,18867,Right Wing
+7ce25703-14bd-4436-92b9-e1af1420dc10,6651,Left Wing
+7ce25703-14bd-4436-92b9-e1af1420dc10,6657,Center Forward
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,20055,Goalkeeper
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,6374,Right Back
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5506,Right Center Back
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5492,Left Center Back
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5211,Left Back
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,6400,Right Midfield
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5470,Right Center Midfield
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5203,Left Center Midfield
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,6402,Left Midfield
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,5503,Center Forward
+019a211b-c936-4f3e-aa2c-cb3001d2a4eb,6379,Secondary Striker
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6629,Goalkeeper
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6856,Right Back
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6614,Right Center Back
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6636,Left Center Back
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6737,Left Back
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6622,Center Defensive Midfield
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6628,Right Midfield
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6626,Right Center Midfield
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6632,Left Center Midfield
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6617,Left Midfield
+cb3b383b-7006-4bd0-9340-22601cf60fd0,6613,Center Forward
+fc3011a7-e89f-4914-a28a-6d61371984f8,20055,Goalkeeper
+fc3011a7-e89f-4914-a28a-6d61371984f8,6379,Right Back
+fc3011a7-e89f-4914-a28a-6d61371984f8,5213,Right Center Back
+fc3011a7-e89f-4914-a28a-6d61371984f8,5492,Left Center Back
+fc3011a7-e89f-4914-a28a-6d61371984f8,5211,Left Back
+fc3011a7-e89f-4914-a28a-6d61371984f8,5203,Center Defensive Midfield
+fc3011a7-e89f-4914-a28a-6d61371984f8,5470,Right Center Midfield
+fc3011a7-e89f-4914-a28a-6d61371984f8,5216,Left Center Midfield
+fc3011a7-e89f-4914-a28a-6d61371984f8,6400,Right Wing
+fc3011a7-e89f-4914-a28a-6d61371984f8,3726,Left Wing
+fc3011a7-e89f-4914-a28a-6d61371984f8,5503,Center Forward
+78308d22-3447-434c-ac6f-bc41b7fe6248,20055,Goalkeeper
+78308d22-3447-434c-ac6f-bc41b7fe6248,6379,Right Back
+78308d22-3447-434c-ac6f-bc41b7fe6248,5213,Right Center Back
+78308d22-3447-434c-ac6f-bc41b7fe6248,5492,Left Center Back
+78308d22-3447-434c-ac6f-bc41b7fe6248,5211,Left Back
+78308d22-3447-434c-ac6f-bc41b7fe6248,5203,Center Defensive Midfield
+78308d22-3447-434c-ac6f-bc41b7fe6248,5470,Right Center Midfield
+78308d22-3447-434c-ac6f-bc41b7fe6248,5216,Left Center Midfield
+78308d22-3447-434c-ac6f-bc41b7fe6248,3726,Right Wing
+78308d22-3447-434c-ac6f-bc41b7fe6248,6402,Left Wing
+78308d22-3447-434c-ac6f-bc41b7fe6248,5503,Center Forward
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,20055,Goalkeeper
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,6374,Right Back
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5213,Right Center Back
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5492,Left Center Back
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5211,Left Back
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5470,Right Defensive Midfield
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5203,Left Defensive Midfield
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,3726,Right Midfield
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5216,Left Midfield
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5503,Right Center Forward
+62fcd4a2-94ed-42f0-9c4e-d994ae217440,5246,Left Center Forward
+dcd47e2f-6a76-499e-abee-413417bd067e,6792,Goalkeeper
+dcd47e2f-6a76-499e-abee-413417bd067e,6758,Right Back
+dcd47e2f-6a76-499e-abee-413417bd067e,6754,Right Center Back
+dcd47e2f-6a76-499e-abee-413417bd067e,6790,Left Center Back
+dcd47e2f-6a76-499e-abee-413417bd067e,6757,Left Back
+dcd47e2f-6a76-499e-abee-413417bd067e,6763,Right Midfield
+dcd47e2f-6a76-499e-abee-413417bd067e,6867,Right Center Midfield
+dcd47e2f-6a76-499e-abee-413417bd067e,6751,Left Center Midfield
+dcd47e2f-6a76-499e-abee-413417bd067e,3236,Left Midfield
+dcd47e2f-6a76-499e-abee-413417bd067e,6761,Right Center Forward
+dcd47e2f-6a76-499e-abee-413417bd067e,6766,Left Center Forward
+017946d3-22af-4721-a607-967a46d614cc,20055,Goalkeeper
+017946d3-22af-4721-a607-967a46d614cc,6374,Right Back
+017946d3-22af-4721-a607-967a46d614cc,5213,Right Center Back
+017946d3-22af-4721-a607-967a46d614cc,5492,Left Center Back
+017946d3-22af-4721-a607-967a46d614cc,5211,Left Back
+017946d3-22af-4721-a607-967a46d614cc,5542,Right Center Midfield
+017946d3-22af-4721-a607-967a46d614cc,5470,Left Center Midfield
+017946d3-22af-4721-a607-967a46d614cc,5477,Right Wing
+017946d3-22af-4721-a607-967a46d614cc,5216,Left Wing
+017946d3-22af-4721-a607-967a46d614cc,5503,Right Center Forward
+017946d3-22af-4721-a607-967a46d614cc,5246,Left Center Forward
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6625,Goalkeeper
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6627,Right Back
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6634,Right Center Back
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6861,Left Center Back
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6619,Left Back
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6633,Right Defensive Midfield
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6863,Left Defensive Midfield
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,5724,Right Wing
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,5693,Center Attacking Midfield
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6621,Left Wing
+28d50aec-9bf1-42fa-bdcf-f1bf396eac53,6630,Center Forward
+c7db0435-fa3c-408f-b616-7fda415add8f,20055,Goalkeeper
+c7db0435-fa3c-408f-b616-7fda415add8f,6379,Right Back
+c7db0435-fa3c-408f-b616-7fda415add8f,5213,Right Center Back
+c7db0435-fa3c-408f-b616-7fda415add8f,5492,Left Center Back
+c7db0435-fa3c-408f-b616-7fda415add8f,5211,Left Back
+c7db0435-fa3c-408f-b616-7fda415add8f,5203,Center Defensive Midfield
+c7db0435-fa3c-408f-b616-7fda415add8f,5470,Right Center Midfield
+c7db0435-fa3c-408f-b616-7fda415add8f,5216,Left Center Midfield
+c7db0435-fa3c-408f-b616-7fda415add8f,5477,Right Wing
+c7db0435-fa3c-408f-b616-7fda415add8f,5503,Left Wing
+c7db0435-fa3c-408f-b616-7fda415add8f,5246,Center Forward
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,20055,Goalkeeper
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,6379,Right Back
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5213,Right Center Back
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5492,Left Center Back
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5211,Left Back
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5203,Center Defensive Midfield
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5470,Right Center Midfield
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5216,Left Center Midfield
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5503,Right Wing
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5477,Left Wing
+d08fe8ef-9203-4a2f-88ef-23e938a4072b,5246,Center Forward
+5aab9551-243e-4abc-8a99-6d86a61d1ada,20055,Goalkeeper
+5aab9551-243e-4abc-8a99-6d86a61d1ada,6379,Right Back
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5213,Right Center Back
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5492,Left Center Back
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5211,Left Back
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5203,Center Defensive Midfield
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5470,Right Center Midfield
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5216,Left Center Midfield
+5aab9551-243e-4abc-8a99-6d86a61d1ada,3726,Right Wing
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5503,Left Wing
+5aab9551-243e-4abc-8a99-6d86a61d1ada,5246,Center Forward
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6625,Goalkeeper
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6627,Right Back
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6634,Right Center Back
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6861,Left Center Back
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6619,Left Back
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6633,Right Defensive Midfield
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6863,Left Defensive Midfield
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6864,Right Wing
+804aac43-dfcb-48e5-abb2-626eacd5aa73,5724,Center Attacking Midfield
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6621,Left Wing
+804aac43-dfcb-48e5-abb2-626eacd5aa73,6630,Center Forward
+93b6ca66-fe44-4efa-8293-58a4a372a572,6625,Goalkeeper
+93b6ca66-fe44-4efa-8293-58a4a372a572,6627,Right Back
+93b6ca66-fe44-4efa-8293-58a4a372a572,6634,Right Center Back
+93b6ca66-fe44-4efa-8293-58a4a372a572,6861,Left Center Back
+93b6ca66-fe44-4efa-8293-58a4a372a572,6619,Left Back
+93b6ca66-fe44-4efa-8293-58a4a372a572,6858,Right Defensive Midfield
+93b6ca66-fe44-4efa-8293-58a4a372a572,6633,Left Defensive Midfield
+93b6ca66-fe44-4efa-8293-58a4a372a572,6864,Right Midfield
+93b6ca66-fe44-4efa-8293-58a4a372a572,5724,Left Midfield
+93b6ca66-fe44-4efa-8293-58a4a372a572,6630,Right Center Forward
+93b6ca66-fe44-4efa-8293-58a4a372a572,6863,Left Center Forward
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,20055,Goalkeeper
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,6374,Right Back
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5213,Right Center Back
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5506,Left Center Back
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,6849,Left Back
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5203,Center Defensive Midfield
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5542,Right Center Midfield
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5216,Left Center Midfield
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,3726,Right Wing
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,6609,Left Wing
+8c660dee-6b60-4bf6-8c8a-601f9ef7561c,5503,Center Forward
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6698,Goalkeeper
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6709,Right Back
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6708,Right Center Back
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6924,Left Center Back
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6776,Left Back
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6775,Right Defensive Midfield
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6712,Left Defensive Midfield
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6699,Right Wing
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6701,Center Attacking Midfield
+c103713a-cef4-4b9d-a19e-be89e435f2c3,5687,Left Wing
+c103713a-cef4-4b9d-a19e-be89e435f2c3,6700,Center Forward
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6698,Goalkeeper
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6709,Right Back
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6708,Right Center Back
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6924,Left Center Back
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6776,Left Back
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6712,Right Defensive Midfield
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6775,Left Defensive Midfield
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6699,Right Wing
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6701,Center Attacking Midfield
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,5687,Left Wing
+11f9b69d-e3c5-4d23-84aa-48bd462a4e31,6700,Center Forward
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6576,Goalkeeper
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6887,Right Center Back
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6573,Center Back
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6572,Left Center Back
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6582,Right Wing Back
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6578,Left Wing Back
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6564,Center Defensive Midfield
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6888,Right Center Midfield
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6565,Left Center Midfield
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6574,Center Attacking Midfield
+fa7f02e7-5fe6-4034-b9dc-4581d8572a25,6897,Center Forward
+9c2ec156-d1be-403d-b4c1-170b5f28750e,20055,Goalkeeper
+9c2ec156-d1be-403d-b4c1-170b5f28750e,6379,Right Back
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5506,Right Center Back
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5492,Left Center Back
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5211,Left Back
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5542,Right Defensive Midfield
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5470,Left Defensive Midfield
+9c2ec156-d1be-403d-b4c1-170b5f28750e,6400,Right Midfield
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5216,Left Midfield
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5503,Right Center Forward
+9c2ec156-d1be-403d-b4c1-170b5f28750e,5246,Left Center Forward
+443c8f2d-32c4-4023-a35b-327699ee888f,20055,Goalkeeper
+443c8f2d-32c4-4023-a35b-327699ee888f,6379,Right Back
+443c8f2d-32c4-4023-a35b-327699ee888f,5213,Right Center Back
+443c8f2d-32c4-4023-a35b-327699ee888f,5506,Left Center Back
+443c8f2d-32c4-4023-a35b-327699ee888f,5211,Left Back
+443c8f2d-32c4-4023-a35b-327699ee888f,5542,Right Defensive Midfield
+443c8f2d-32c4-4023-a35b-327699ee888f,5203,Left Defensive Midfield
+443c8f2d-32c4-4023-a35b-327699ee888f,6400,Right Midfield
+443c8f2d-32c4-4023-a35b-327699ee888f,6609,Left Midfield
+443c8f2d-32c4-4023-a35b-327699ee888f,5503,Right Center Forward
+443c8f2d-32c4-4023-a35b-327699ee888f,5246,Left Center Forward
+5862507d-2926-485a-b3d8-c1d4dafa7756,6931,Goalkeeper
+5862507d-2926-485a-b3d8-c1d4dafa7756,6922,Right Back
+5862507d-2926-485a-b3d8-c1d4dafa7756,7692,Right Center Back
+5862507d-2926-485a-b3d8-c1d4dafa7756,6923,Left Center Back
+5862507d-2926-485a-b3d8-c1d4dafa7756,8204,Left Back
+5862507d-2926-485a-b3d8-c1d4dafa7756,15805,Right Defensive Midfield
+5862507d-2926-485a-b3d8-c1d4dafa7756,6920,Left Defensive Midfield
+5862507d-2926-485a-b3d8-c1d4dafa7756,4265,Right Wing
+5862507d-2926-485a-b3d8-c1d4dafa7756,10755,Center Attacking Midfield
+5862507d-2926-485a-b3d8-c1d4dafa7756,6928,Left Wing
+5862507d-2926-485a-b3d8-c1d4dafa7756,6930,Center Forward
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,20055,Goalkeeper
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,6379,Right Back
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5213,Right Center Back
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5506,Left Center Back
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5211,Left Back
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5470,Right Defensive Midfield
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5203,Left Defensive Midfield
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,6609,Right Midfield
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5216,Left Midfield
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5503,Right Center Forward
+6e45bc7e-fc84-412a-9bda-f6411cce3ba1,5246,Left Center Forward
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6378,Goalkeeper
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6375,Right Back
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6376,Right Center Back
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,5249,Left Center Back
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6320,Left Back
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6384,Right Defensive Midfield
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6381,Left Defensive Midfield
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,5199,Right Midfield
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,5633,Left Midfield
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,6377,Right Center Forward
+97018d01-bf42-4cac-a2fd-d22bf20b21fe,5487,Left Center Forward
+f8eda531-2671-4b37-b348-4a851a56e921,20055,Goalkeeper
+f8eda531-2671-4b37-b348-4a851a56e921,6374,Right Back
+f8eda531-2671-4b37-b348-4a851a56e921,5213,Right Center Back
+f8eda531-2671-4b37-b348-4a851a56e921,5492,Left Center Back
+f8eda531-2671-4b37-b348-4a851a56e921,5211,Left Back
+f8eda531-2671-4b37-b348-4a851a56e921,5470,Right Defensive Midfield
+f8eda531-2671-4b37-b348-4a851a56e921,5203,Left Defensive Midfield
+f8eda531-2671-4b37-b348-4a851a56e921,10802,Right Midfield
+f8eda531-2671-4b37-b348-4a851a56e921,5216,Left Midfield
+f8eda531-2671-4b37-b348-4a851a56e921,5503,Right Center Forward
+f8eda531-2671-4b37-b348-4a851a56e921,5246,Left Center Forward
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6378,Goalkeeper
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6375,Right Back
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6376,Right Center Back
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,5249,Left Center Back
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6320,Left Back
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6384,Right Defensive Midfield
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,6381,Left Defensive Midfield
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,5199,Right Midfield
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,19669,Left Midfield
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,5487,Right Center Forward
+6ebbb8c4-6917-41d1-8ff2-81a26ece791e,5633,Left Center Forward
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,20055,Goalkeeper
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,6379,Right Back
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5213,Right Center Back
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5492,Left Center Back
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5211,Left Back
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5470,Right Defensive Midfield
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5203,Left Defensive Midfield
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,3726,Right Midfield
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,10802,Left Midfield
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5503,Right Center Forward
+0097a6c3-fb6e-4aa0-a480-fc5d97b200fa,5246,Left Center Forward
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6378,Goalkeeper
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6375,Right Back
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6376,Right Center Back
+aa2d9090-51b1-47c6-9296-8a9d9f078953,5249,Left Center Back
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6320,Left Back
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6384,Right Defensive Midfield
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6381,Left Defensive Midfield
+aa2d9090-51b1-47c6-9296-8a9d9f078953,6383,Right Midfield
+aa2d9090-51b1-47c6-9296-8a9d9f078953,19669,Left Midfield
+aa2d9090-51b1-47c6-9296-8a9d9f078953,5487,Right Center Forward
+aa2d9090-51b1-47c6-9296-8a9d9f078953,5199,Left Center Forward
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6378,Goalkeeper
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6375,Right Back
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6376,Right Center Back
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,5249,Left Center Back
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6320,Left Back
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6383,Right Defensive Midfield
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6381,Left Defensive Midfield
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,5199,Right Midfield
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,19669,Left Midfield
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,6382,Right Center Forward
+4406b740-83b3-47d0-af9a-2d70af3d8a8c,5487,Left Center Forward
+46eabe4a-b046-4a3a-98c3-ad2368724e92,20055,Goalkeeper
+46eabe4a-b046-4a3a-98c3-ad2368724e92,6379,Right Back
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5506,Right Center Back
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5492,Left Center Back
+46eabe4a-b046-4a3a-98c3-ad2368724e92,6849,Left Back
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5470,Right Defensive Midfield
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5203,Left Defensive Midfield
+46eabe4a-b046-4a3a-98c3-ad2368724e92,3726,Right Midfield
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5216,Left Midfield
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5503,Right Center Forward
+46eabe4a-b046-4a3a-98c3-ad2368724e92,5246,Left Center Forward
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6848,Goalkeeper
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6569,Right Back
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6561,Right Center Back
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,4443,Left Center Back
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6559,Left Back
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6843,Right Defensive Midfield
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6557,Left Defensive Midfield
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6742,Right Wing
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6847,Center Attacking Midfield
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6740,Left Wing
+d5ecd436-e3c4-4f3d-b804-f24d91ae99a8,6739,Center Forward
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6848,Goalkeeper
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6569,Right Back
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6561,Right Center Back
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,4443,Left Center Back
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6559,Left Back
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6575,Right Defensive Midfield
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6557,Left Defensive Midfield
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6742,Right Midfield
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6740,Left Midfield
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6566,Right Center Forward
+2165ca0c-cd8d-42e0-96a5-860f4675e2d2,6563,Left Center Forward
+3f60c103-f400-4960-82eb-e0195bdaeedb,20055,Goalkeeper
+3f60c103-f400-4960-82eb-e0195bdaeedb,6374,Right Back
+3f60c103-f400-4960-82eb-e0195bdaeedb,5506,Right Center Back
+3f60c103-f400-4960-82eb-e0195bdaeedb,5492,Left Center Back
+3f60c103-f400-4960-82eb-e0195bdaeedb,6849,Left Back
+3f60c103-f400-4960-82eb-e0195bdaeedb,5470,Right Defensive Midfield
+3f60c103-f400-4960-82eb-e0195bdaeedb,5203,Left Defensive Midfield
+3f60c103-f400-4960-82eb-e0195bdaeedb,6379,Right Midfield
+3f60c103-f400-4960-82eb-e0195bdaeedb,5216,Left Midfield
+3f60c103-f400-4960-82eb-e0195bdaeedb,5503,Right Center Forward
+3f60c103-f400-4960-82eb-e0195bdaeedb,5246,Left Center Forward
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6395,Goalkeeper
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6386,Right Back
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6397,Right Center Back
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,4353,Left Center Back
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6392,Left Back
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6388,Right Defensive Midfield
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6389,Left Defensive Midfield
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6393,Right Wing
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6391,Center Attacking Midfield
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6387,Left Wing
+d7263940-a2fb-48fb-b53a-a8d9e60cce1a,6394,Center Forward
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,20055,Goalkeeper
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,6379,Right Back
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5213,Right Center Back
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5492,Left Center Back
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5211,Left Back
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5203,Right Defensive Midfield
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5542,Left Defensive Midfield
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5470,Right Midfield
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,10802,Left Midfield
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5503,Right Center Forward
+8b4bb140-a638-4e5a-8054-5a79ab186dc2,5246,Left Center Forward
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,20055,Goalkeeper
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,6374,Right Back
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5213,Right Center Back
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5492,Left Center Back
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5211,Left Back
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5470,Right Defensive Midfield
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5203,Left Defensive Midfield
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,6379,Right Midfield
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5542,Left Midfield
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5503,Right Center Forward
+dd326c1d-3dae-46cd-a302-b2b99ff029d3,5246,Left Center Forward
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,20055,Goalkeeper
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,6374,Right Back
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5213,Right Center Back
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5492,Left Center Back
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5211,Left Back
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5203,Right Defensive Midfield
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5470,Left Defensive Midfield
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,6402,Right Midfield
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5216,Left Midfield
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5503,Right Center Forward
+ba2f6bd1-d176-4f35-8d0a-3a477a6ff4ce,5246,Left Center Forward
+04216a0e-7dbe-4666-b120-464271ad83b3,6722,Goalkeeper
+04216a0e-7dbe-4666-b120-464271ad83b3,6716,Right Back
+04216a0e-7dbe-4666-b120-464271ad83b3,5534,Right Center Back
+04216a0e-7dbe-4666-b120-464271ad83b3,6826,Left Center Back
+04216a0e-7dbe-4666-b120-464271ad83b3,6718,Left Back
+04216a0e-7dbe-4666-b120-464271ad83b3,5737,Right Defensive Midfield
+04216a0e-7dbe-4666-b120-464271ad83b3,6715,Left Defensive Midfield
+04216a0e-7dbe-4666-b120-464271ad83b3,6821,Right Wing
+04216a0e-7dbe-4666-b120-464271ad83b3,5504,Center Attacking Midfield
+04216a0e-7dbe-4666-b120-464271ad83b3,6720,Left Wing
+04216a0e-7dbe-4666-b120-464271ad83b3,6334,Center Forward
+287770a9-59cc-4641-a9f9-fb19381f54b8,20055,Goalkeeper
+287770a9-59cc-4641-a9f9-fb19381f54b8,6374,Right Back
+287770a9-59cc-4641-a9f9-fb19381f54b8,5213,Right Center Back
+287770a9-59cc-4641-a9f9-fb19381f54b8,5492,Left Center Back
+287770a9-59cc-4641-a9f9-fb19381f54b8,5211,Left Back
+287770a9-59cc-4641-a9f9-fb19381f54b8,5203,Right Defensive Midfield
+287770a9-59cc-4641-a9f9-fb19381f54b8,5542,Left Defensive Midfield
+287770a9-59cc-4641-a9f9-fb19381f54b8,5470,Right Midfield
+287770a9-59cc-4641-a9f9-fb19381f54b8,3726,Left Midfield
+287770a9-59cc-4641-a9f9-fb19381f54b8,5503,Right Center Forward
+287770a9-59cc-4641-a9f9-fb19381f54b8,5246,Left Center Forward
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,20055,Goalkeeper
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,6374,Right Back
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5213,Right Center Back
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5492,Left Center Back
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5211,Left Back
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5203,Right Defensive Midfield
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5506,Left Defensive Midfield
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5542,Right Midfield
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,3726,Left Midfield
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5503,Right Center Forward
+486cdfbe-adbe-4e3a-8777-172228c0e5b7,5246,Left Center Forward
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6610,Goalkeeper
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6605,Right Back
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6894,Right Center Back
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6603,Left Center Back
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6895,Left Back
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6599,Right Defensive Midfield
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6597,Left Defensive Midfield
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6608,Right Wing
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6606,Center Attacking Midfield
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,6875,Left Wing
+15c9d22b-8243-4e59-bc58-e70fa34ced4f,3302,Center Forward
+e962a697-21ce-4a0f-838e-12c3175c66da,20055,Goalkeeper
+e962a697-21ce-4a0f-838e-12c3175c66da,6374,Right Back
+e962a697-21ce-4a0f-838e-12c3175c66da,5213,Right Center Back
+e962a697-21ce-4a0f-838e-12c3175c66da,5492,Left Center Back
+e962a697-21ce-4a0f-838e-12c3175c66da,5211,Left Back
+e962a697-21ce-4a0f-838e-12c3175c66da,5470,Right Defensive Midfield
+e962a697-21ce-4a0f-838e-12c3175c66da,5203,Left Defensive Midfield
+e962a697-21ce-4a0f-838e-12c3175c66da,6402,Right Midfield
+e962a697-21ce-4a0f-838e-12c3175c66da,5216,Left Midfield
+e962a697-21ce-4a0f-838e-12c3175c66da,5503,Right Center Forward
+e962a697-21ce-4a0f-838e-12c3175c66da,5246,Left Center Forward
+8245525d-43ba-46d1-8af2-359c84713702,20055,Goalkeeper
+8245525d-43ba-46d1-8af2-359c84713702,6400,Right Back
+8245525d-43ba-46d1-8af2-359c84713702,5213,Right Center Back
+8245525d-43ba-46d1-8af2-359c84713702,5492,Left Center Back
+8245525d-43ba-46d1-8af2-359c84713702,5211,Left Back
+8245525d-43ba-46d1-8af2-359c84713702,5542,Right Defensive Midfield
+8245525d-43ba-46d1-8af2-359c84713702,5203,Left Defensive Midfield
+8245525d-43ba-46d1-8af2-359c84713702,5470,Right Midfield
+8245525d-43ba-46d1-8af2-359c84713702,6402,Left Midfield
+8245525d-43ba-46d1-8af2-359c84713702,5503,Right Center Forward
+8245525d-43ba-46d1-8af2-359c84713702,5246,Left Center Forward
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6610,Goalkeeper
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6605,Right Back
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6894,Right Center Back
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6603,Left Center Back
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6895,Left Back
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6599,Center Defensive Midfield
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6608,Right Center Midfield
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6834,Left Center Midfield
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6597,Center Attacking Midfield
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,6600,Right Center Forward
+c4bcbca5-8551-4631-9f23-a8b13bc369a0,3302,Left Center Forward
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6610,Goalkeeper
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6605,Right Back
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6894,Right Center Back
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6601,Left Center Back
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6895,Left Back
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6599,Right Defensive Midfield
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6834,Left Defensive Midfield
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6608,Right Wing
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6597,Center Attacking Midfield
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,3302,Left Wing
+cc01f391-ea14-40d7-a58b-d3fe615cf42b,6600,Center Forward
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6590,Goalkeeper
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6593,Right Back
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6891,Right Center Back
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6746,Left Center Back
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6596,Left Back
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6589,Right Defensive Midfield
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6595,Left Defensive Midfield
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6583,Right Midfield
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,4367,Left Midfield
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,6584,Right Center Forward
+b5765eac-c8e3-4d1a-9a84-393a6afad2e4,5718,Left Center Forward
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,20055,Goalkeeper
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,6374,Right Back
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5492,Right Center Back
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,6332,Left Center Back
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5211,Left Back
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5542,Right Defensive Midfield
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5203,Left Defensive Midfield
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5470,Right Midfield
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5216,Left Midfield
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5503,Right Center Forward
+605eb3c7-8d9a-4b86-a4b1-14e5f1be2c88,5246,Left Center Forward
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6590,Goalkeeper
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6593,Right Back
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6592,Right Center Back
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6746,Left Center Back
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6596,Left Back
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6589,Right Defensive Midfield
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6595,Left Defensive Midfield
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6583,Right Midfield
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6846,Left Midfield
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,6584,Right Center Forward
+a734e5f4-f092-43e8-b29d-355cb6ac19d1,4367,Left Center Forward
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,20055,Goalkeeper
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,6379,Right Back
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5213,Right Center Back
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5492,Left Center Back
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5211,Left Back
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5203,Center Defensive Midfield
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5470,Right Center Midfield
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5216,Left Center Midfield
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5542,Center Attacking Midfield
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5503,Right Center Forward
+f1bc0682-f31c-4bc2-89a1-60e8ea1a2646,5246,Left Center Forward
+53803bcb-7401-4c8b-995c-fa3173ba2001,6795,Goalkeeper
+53803bcb-7401-4c8b-995c-fa3173ba2001,6797,Right Back
+53803bcb-7401-4c8b-995c-fa3173ba2001,6804,Right Center Back
+53803bcb-7401-4c8b-995c-fa3173ba2001,6890,Left Center Back
+53803bcb-7401-4c8b-995c-fa3173ba2001,6805,Left Back
+53803bcb-7401-4c8b-995c-fa3173ba2001,6798,Right Defensive Midfield
+53803bcb-7401-4c8b-995c-fa3173ba2001,6852,Left Defensive Midfield
+53803bcb-7401-4c8b-995c-fa3173ba2001,6799,Right Midfield
+53803bcb-7401-4c8b-995c-fa3173ba2001,5516,Left Midfield
+53803bcb-7401-4c8b-995c-fa3173ba2001,5217,Right Center Forward
+53803bcb-7401-4c8b-995c-fa3173ba2001,6297,Left Center Forward
+f0386b83-ad76-4814-b896-e69ea3b23b19,6795,Goalkeeper
+f0386b83-ad76-4814-b896-e69ea3b23b19,6805,Right Back
+f0386b83-ad76-4814-b896-e69ea3b23b19,6794,Right Center Back
+f0386b83-ad76-4814-b896-e69ea3b23b19,6890,Left Center Back
+f0386b83-ad76-4814-b896-e69ea3b23b19,6830,Left Back
+f0386b83-ad76-4814-b896-e69ea3b23b19,6798,Right Defensive Midfield
+f0386b83-ad76-4814-b896-e69ea3b23b19,6852,Left Defensive Midfield
+f0386b83-ad76-4814-b896-e69ea3b23b19,6797,Right Midfield
+f0386b83-ad76-4814-b896-e69ea3b23b19,5516,Left Midfield
+f0386b83-ad76-4814-b896-e69ea3b23b19,5217,Right Center Forward
+f0386b83-ad76-4814-b896-e69ea3b23b19,6297,Left Center Forward
+444b36fc-7b98-489f-8e75-083c57e87425,6755,Goalkeeper
+444b36fc-7b98-489f-8e75-083c57e87425,6772,Right Back
+444b36fc-7b98-489f-8e75-083c57e87425,6762,Right Center Back
+444b36fc-7b98-489f-8e75-083c57e87425,6752,Left Center Back
+444b36fc-7b98-489f-8e75-083c57e87425,6828,Left Back
+444b36fc-7b98-489f-8e75-083c57e87425,6753,Right Midfield
+444b36fc-7b98-489f-8e75-083c57e87425,6771,Right Center Midfield
+444b36fc-7b98-489f-8e75-083c57e87425,6857,Center Midfield
+444b36fc-7b98-489f-8e75-083c57e87425,6765,Left Center Midfield
+444b36fc-7b98-489f-8e75-083c57e87425,6759,Left Midfield
+444b36fc-7b98-489f-8e75-083c57e87425,6862,Center Forward
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,20055,Goalkeeper
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,6379,Right Back
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5213,Right Center Back
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,6332,Left Center Back
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5211,Left Back
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5203,Right Defensive Midfield
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5542,Left Defensive Midfield
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5470,Right Midfield
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,6609,Left Midfield
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5503,Right Center Forward
+f03bfc61-de70-4769-bc0d-54cda8a1dce1,5246,Left Center Forward
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6755,Goalkeeper
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6772,Right Back
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6762,Right Center Back
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6752,Left Center Back
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6828,Left Back
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6753,Right Midfield
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6829,Right Center Midfield
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6765,Center Midfield
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6771,Left Center Midfield
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6759,Left Midfield
+367505ef-7c7a-49fd-b82e-7ba4f6f8fd90,6862,Center Forward
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6755,Goalkeeper
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6772,Right Back
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6762,Right Center Back
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6752,Left Center Back
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6828,Left Back
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,5588,Right Midfield
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6765,Right Center Midfield
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6753,Center Midfield
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6771,Left Center Midfield
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6829,Left Midfield
+3cdd8a9d-0a4a-4205-bcae-1bec5bb339b7,6862,Center Forward
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,20055,Goalkeeper
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,6379,Right Back
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5213,Right Center Back
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,6332,Left Center Back
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5211,Left Back
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5203,Right Defensive Midfield
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5470,Left Defensive Midfield
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,6400,Right Midfield
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,6402,Left Midfield
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5503,Right Center Forward
+e84f55aa-8f83-4005-8c3e-c6817bb34c11,5246,Left Center Forward
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6755,Goalkeeper
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6772,Right Back
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6762,Right Center Back
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6752,Left Center Back
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6828,Left Back
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,5588,Right Midfield
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6771,Right Center Midfield
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6753,Center Midfield
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6765,Left Center Midfield
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6829,Left Midfield
+18ffe2ed-ddf5-4af9-af45-1416c19db8b5,6862,Center Forward
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,20055,Goalkeeper
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,6379,Right Back
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5213,Right Center Back
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,6332,Left Center Back
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5211,Left Back
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5470,Right Defensive Midfield
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5542,Left Defensive Midfield
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5216,Right Midfield
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,6402,Left Midfield
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5503,Right Center Forward
+d9851940-acf3-4ffe-9f9c-aa5af09d5986,5246,Left Center Forward
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6730,Goalkeeper
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6738,Right Back
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,5537,Right Center Back
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6777,Left Center Back
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6913,Left Back
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6729,Right Defensive Midfield
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,5582,Left Defensive Midfield
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6800,Right Wing
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6779,Center Attacking Midfield
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6735,Left Wing
+6d8521c9-cedf-4fe5-afbd-fa241215e1b4,6732,Center Forward
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,20055,Goalkeeper
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,6379,Right Back
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5213,Right Center Back
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,6332,Left Center Back
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5211,Left Back
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5470,Right Defensive Midfield
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5542,Left Defensive Midfield
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,6400,Right Midfield
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5216,Left Midfield
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5503,Right Center Forward
+1b5a7825-a3ff-469c-ad2f-c5029d0aff61,5246,Left Center Forward
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6730,Goalkeeper
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6738,Right Back
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,5537,Right Center Back
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6777,Left Center Back
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6913,Left Back
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,5582,Right Defensive Midfield
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6773,Left Defensive Midfield
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6800,Right Midfield
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6725,Left Midfield
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6735,Right Center Forward
+14d7ec6c-bf65-47d5-a18f-bbb2b5f3f63d,6732,Left Center Forward
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6730,Goalkeeper
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6738,Right Back
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,5537,Right Center Back
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6777,Left Center Back
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6913,Left Back
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,5582,Right Defensive Midfield
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6773,Left Defensive Midfield
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6725,Right Midfield
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6774,Left Midfield
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6735,Right Center Forward
+2c00b3b2-1a43-4afa-a08e-6bc33ca34dfc,6732,Left Center Forward
+23080412-cdc5-49b3-9274-6655bb0519ab,5597,Goalkeeper
+23080412-cdc5-49b3-9274-6655bb0519ab,5721,Right Back
+23080412-cdc5-49b3-9274-6655bb0519ab,5485,Right Center Back
+23080412-cdc5-49b3-9274-6655bb0519ab,5201,Left Center Back
+23080412-cdc5-49b3-9274-6655bb0519ab,5552,Left Back
+23080412-cdc5-49b3-9274-6655bb0519ab,5539,Center Defensive Midfield
+23080412-cdc5-49b3-9274-6655bb0519ab,5463,Right Center Midfield
+23080412-cdc5-49b3-9274-6655bb0519ab,5456,Center Midfield
+23080412-cdc5-49b3-9274-6655bb0519ab,5574,Left Center Midfield
+23080412-cdc5-49b3-9274-6655bb0519ab,5207,Right Center Forward
+23080412-cdc5-49b3-9274-6655bb0519ab,19677,Left Center Forward
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,20055,Goalkeeper
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,6379,Right Back
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5213,Right Center Back
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,6332,Left Center Back
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5211,Left Back
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5542,Right Midfield
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5203,Right Center Midfield
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5470,Left Center Midfield
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5216,Left Midfield
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5246,Right Center Forward
+e4ae4d73-a3df-4497-b08f-68a472f37eb7,5503,Left Center Forward
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5597,Goalkeeper
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5202,Right Back
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5485,Right Center Back
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5201,Left Center Back
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5552,Left Back
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5721,Center Defensive Midfield
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5463,Right Midfield
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5539,Right Center Midfield
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5574,Left Center Midfield
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5456,Left Midfield
+ce3717db-23e5-4989-9bb6-9ece88bc5378,5207,Center Forward
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5597,Goalkeeper
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5202,Right Back
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5485,Right Center Back
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5201,Left Center Back
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5552,Left Back
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5721,Center Defensive Midfield
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5574,Right Center Midfield
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5463,Left Center Midfield
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,6399,Right Wing
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5719,Left Wing
+ec737ce5-ba19-49e3-bbe2-7b5ba96c24a5,5207,Center Forward
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,20055,Goalkeeper
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,6374,Right Back
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5213,Right Center Back
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,6332,Left Center Back
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5211,Left Back
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,6379,Right Midfield
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5203,Right Center Midfield
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5470,Left Center Midfield
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5542,Left Midfield
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5503,Right Center Forward
+91ac0afd-1fcb-4a92-ba03-8018c93a7656,5246,Left Center Forward
+dc496399-8586-4b22-a423-6e15b4e8886f,20055,Goalkeeper
+dc496399-8586-4b22-a423-6e15b4e8886f,6379,Right Back
+dc496399-8586-4b22-a423-6e15b4e8886f,5506,Right Center Back
+dc496399-8586-4b22-a423-6e15b4e8886f,6332,Left Center Back
+dc496399-8586-4b22-a423-6e15b4e8886f,5211,Left Back
+dc496399-8586-4b22-a423-6e15b4e8886f,5542,Right Defensive Midfield
+dc496399-8586-4b22-a423-6e15b4e8886f,5470,Left Defensive Midfield
+dc496399-8586-4b22-a423-6e15b4e8886f,5477,Right Midfield
+dc496399-8586-4b22-a423-6e15b4e8886f,5216,Left Midfield
+dc496399-8586-4b22-a423-6e15b4e8886f,5503,Right Center Forward
+dc496399-8586-4b22-a423-6e15b4e8886f,5246,Left Center Forward
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6692,Goalkeeper
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6806,Right Back
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6809,Right Center Back
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6682,Left Center Back
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6675,Left Back
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6687,Center Defensive Midfield
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6691,Right Midfield
+e867c0d8-ab53-4ec5-923c-a7920b99df72,5678,Right Center Midfield
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6683,Left Center Midfield
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6780,Left Midfield
+e867c0d8-ab53-4ec5-923c-a7920b99df72,6678,Center Forward
+701adf2f-aeed-45e7-948a-9dd486421b86,20055,Goalkeeper
+701adf2f-aeed-45e7-948a-9dd486421b86,6374,Right Back
+701adf2f-aeed-45e7-948a-9dd486421b86,5506,Right Center Back
+701adf2f-aeed-45e7-948a-9dd486421b86,6332,Left Center Back
+701adf2f-aeed-45e7-948a-9dd486421b86,5211,Left Back
+701adf2f-aeed-45e7-948a-9dd486421b86,5542,Right Defensive Midfield
+701adf2f-aeed-45e7-948a-9dd486421b86,5470,Left Defensive Midfield
+701adf2f-aeed-45e7-948a-9dd486421b86,6379,Right Midfield
+701adf2f-aeed-45e7-948a-9dd486421b86,5216,Left Midfield
+701adf2f-aeed-45e7-948a-9dd486421b86,5503,Right Center Forward
+701adf2f-aeed-45e7-948a-9dd486421b86,5246,Left Center Forward
+181b0255-c9de-4add-8223-27bbb024b005,20055,Goalkeeper
+181b0255-c9de-4add-8223-27bbb024b005,6374,Right Back
+181b0255-c9de-4add-8223-27bbb024b005,5506,Right Center Back
+181b0255-c9de-4add-8223-27bbb024b005,6332,Left Center Back
+181b0255-c9de-4add-8223-27bbb024b005,5211,Left Back
+181b0255-c9de-4add-8223-27bbb024b005,5542,Right Defensive Midfield
+181b0255-c9de-4add-8223-27bbb024b005,5470,Left Defensive Midfield
+181b0255-c9de-4add-8223-27bbb024b005,10802,Right Midfield
+181b0255-c9de-4add-8223-27bbb024b005,6810,Left Midfield
+181b0255-c9de-4add-8223-27bbb024b005,5503,Right Center Forward
+181b0255-c9de-4add-8223-27bbb024b005,5246,Left Center Forward
+856acc25-375f-4f88-af70-5b9688aad48d,6694,Goalkeeper
+856acc25-375f-4f88-af70-5b9688aad48d,6689,Right Back
+856acc25-375f-4f88-af70-5b9688aad48d,6713,Right Center Back
+856acc25-375f-4f88-af70-5b9688aad48d,6693,Left Center Back
+856acc25-375f-4f88-af70-5b9688aad48d,6885,Left Back
+856acc25-375f-4f88-af70-5b9688aad48d,6673,Right Midfield
+856acc25-375f-4f88-af70-5b9688aad48d,6671,Right Center Midfield
+856acc25-375f-4f88-af70-5b9688aad48d,6669,Left Center Midfield
+856acc25-375f-4f88-af70-5b9688aad48d,6695,Left Midfield
+856acc25-375f-4f88-af70-5b9688aad48d,6690,Center Attacking Midfield
+856acc25-375f-4f88-af70-5b9688aad48d,6721,Secondary Striker
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,20055,Goalkeeper
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,6379,Right Back
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5213,Right Center Back
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,6332,Left Center Back
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5211,Left Back
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5470,Right Center Midfield
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5203,Left Center Midfield
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5542,Right Wing
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,10802,Left Wing
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5503,Right Center Forward
+285b6ce8-ddd3-4cb4-96a3-2b1fbfd80dfc,5246,Left Center Forward
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6654,Goalkeeper
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6836,Right Center Back
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6648,Center Back
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6647,Left Center Back
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6655,Right Defensive Midfield
+f57a4025-f765-44b5-aaa9-76c28b84af3f,5563,Left Defensive Midfield
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6831,Right Midfield
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6646,Left Midfield
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6651,Center Attacking Midfield
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6657,Right Center Forward
+f57a4025-f765-44b5-aaa9-76c28b84af3f,6658,Left Center Forward
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,20055,Goalkeeper
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,6374,Right Back
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5213,Right Center Back
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,6332,Left Center Back
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5211,Left Back
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5470,Right Center Midfield
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5203,Left Center Midfield
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,6379,Right Wing
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,10802,Left Wing
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5503,Right Center Forward
+56e5b457-4ba0-439d-acee-41c1b14dd9ba,5246,Left Center Forward
+1ce736bb-6845-4e32-b888-06ca406c64ef,20055,Goalkeeper
+1ce736bb-6845-4e32-b888-06ca406c64ef,6374,Right Back
+1ce736bb-6845-4e32-b888-06ca406c64ef,5213,Right Center Back
+1ce736bb-6845-4e32-b888-06ca406c64ef,5492,Left Center Back
+1ce736bb-6845-4e32-b888-06ca406c64ef,5211,Left Back
+1ce736bb-6845-4e32-b888-06ca406c64ef,5203,Right Center Midfield
+1ce736bb-6845-4e32-b888-06ca406c64ef,5542,Left Center Midfield
+1ce736bb-6845-4e32-b888-06ca406c64ef,5470,Right Wing
+1ce736bb-6845-4e32-b888-06ca406c64ef,6379,Left Wing
+1ce736bb-6845-4e32-b888-06ca406c64ef,5503,Right Center Forward
+1ce736bb-6845-4e32-b888-06ca406c64ef,5246,Left Center Forward
+45461278-78a7-46db-bbb3-cccb58948df2,6654,Goalkeeper
+45461278-78a7-46db-bbb3-cccb58948df2,6831,Right Center Back
+45461278-78a7-46db-bbb3-cccb58948df2,6648,Center Back
+45461278-78a7-46db-bbb3-cccb58948df2,6647,Left Center Back
+45461278-78a7-46db-bbb3-cccb58948df2,6659,Right Defensive Midfield
+45461278-78a7-46db-bbb3-cccb58948df2,5563,Left Defensive Midfield
+45461278-78a7-46db-bbb3-cccb58948df2,6651,Right Midfield
+45461278-78a7-46db-bbb3-cccb58948df2,6646,Left Midfield
+45461278-78a7-46db-bbb3-cccb58948df2,6661,Right Attacking Midfield
+45461278-78a7-46db-bbb3-cccb58948df2,6832,Right Center Forward
+45461278-78a7-46db-bbb3-cccb58948df2,6658,Left Center Forward
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,20055,Goalkeeper
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,6374,Right Back
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5213,Right Center Back
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5492,Left Center Back
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,6849,Left Back
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5542,Right Defensive Midfield
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5470,Left Defensive Midfield
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,3501,Right Midfield
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5216,Left Midfield
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5246,Right Center Forward
+e4e5a04e-42f5-4e0e-9b0c-eea93c260543,5503,Left Center Forward
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6629,Goalkeeper
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6614,Right Back
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6615,Right Center Back
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6855,Left Center Back
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6612,Left Back
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6736,Right Defensive Midfield
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6626,Left Defensive Midfield
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6838,Right Midfield
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6617,Left Midfield
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6038,Right Center Forward
+0e2a7e5f-1192-4ca9-b674-36945d770d7f,6613,Left Center Forward
+e9e6682a-9987-45a8-b105-ffe0037c1973,6629,Goalkeeper
+e9e6682a-9987-45a8-b105-ffe0037c1973,6614,Right Back
+e9e6682a-9987-45a8-b105-ffe0037c1973,6615,Right Center Back
+e9e6682a-9987-45a8-b105-ffe0037c1973,6855,Left Center Back
+e9e6682a-9987-45a8-b105-ffe0037c1973,6612,Left Back
+e9e6682a-9987-45a8-b105-ffe0037c1973,6736,Right Defensive Midfield
+e9e6682a-9987-45a8-b105-ffe0037c1973,6626,Left Defensive Midfield
+e9e6682a-9987-45a8-b105-ffe0037c1973,6617,Right Midfield
+e9e6682a-9987-45a8-b105-ffe0037c1973,6737,Left Midfield
+e9e6682a-9987-45a8-b105-ffe0037c1973,6038,Right Center Forward
+e9e6682a-9987-45a8-b105-ffe0037c1973,6613,Left Center Forward
+c94f74a3-6818-4e03-a477-521397c1a31f,6629,Goalkeeper
+c94f74a3-6818-4e03-a477-521397c1a31f,6614,Right Back
+c94f74a3-6818-4e03-a477-521397c1a31f,6615,Right Center Back
+c94f74a3-6818-4e03-a477-521397c1a31f,6855,Left Center Back
+c94f74a3-6818-4e03-a477-521397c1a31f,6737,Left Back
+c94f74a3-6818-4e03-a477-521397c1a31f,6736,Right Defensive Midfield
+c94f74a3-6818-4e03-a477-521397c1a31f,6626,Left Defensive Midfield
+c94f74a3-6818-4e03-a477-521397c1a31f,6617,Right Midfield
+c94f74a3-6818-4e03-a477-521397c1a31f,6613,Left Midfield
+c94f74a3-6818-4e03-a477-521397c1a31f,6616,Right Center Forward
+c94f74a3-6818-4e03-a477-521397c1a31f,6874,Left Center Forward
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6768,Goalkeeper
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6756,Right Back
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6754,Right Center Back
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6769,Left Center Back
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6757,Left Back
+6cc6ba19-201c-4725-9ed8-5336cf27432d,3236,Right Defensive Midfield
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6758,Left Defensive Midfield
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6870,Right Midfield
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6770,Left Midfield
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6761,Right Center Forward
+6cc6ba19-201c-4725-9ed8-5336cf27432d,6766,Left Center Forward
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,20055,Goalkeeper
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,6374,Right Back
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5213,Right Center Back
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5492,Left Center Back
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,6849,Left Back
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5203,Center Defensive Midfield
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5542,Right Center Midfield
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5216,Left Center Midfield
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,6402,Right Wing
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,3501,Left Wing
+cb3e3364-5fc9-42e2-b937-d90b3822efd4,5246,Center Forward
+0beef0f2-a52a-4346-9de2-a25950ba7bae,20055,Goalkeeper
+0beef0f2-a52a-4346-9de2-a25950ba7bae,6379,Right Back
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5213,Right Center Back
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5492,Left Center Back
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5211,Left Back
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5203,Center Defensive Midfield
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5542,Right Center Midfield
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5216,Left Center Midfield
+0beef0f2-a52a-4346-9de2-a25950ba7bae,3501,Center Attacking Midfield
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5503,Right Center Forward
+0beef0f2-a52a-4346-9de2-a25950ba7bae,5246,Left Center Forward
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6768,Goalkeeper
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6791,Right Back
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6754,Right Center Back
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6769,Left Center Back
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6757,Left Back
+79b2d09b-e46c-4e35-8132-579cded5cb9e,5685,Right Defensive Midfield
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6758,Left Defensive Midfield
+79b2d09b-e46c-4e35-8132-579cded5cb9e,3236,Right Midfield
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6770,Left Midfield
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6767,Right Center Forward
+79b2d09b-e46c-4e35-8132-579cded5cb9e,6766,Left Center Forward
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,20055,Goalkeeper
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,6379,Right Back
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,6196,Right Center Back
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,6849,Left Center Back
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,5211,Left Back
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,5470,Right Defensive Midfield
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,5203,Left Defensive Midfield
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,6402,Right Midfield
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,3501,Left Midfield
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,5503,Right Center Forward
+8a9d0cbb-179f-4ba1-bd0a-c369bc0c0902,5246,Left Center Forward
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6625,Goalkeeper
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6627,Right Back
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6634,Right Center Back
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6872,Left Center Back
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6619,Left Back
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6863,Right Defensive Midfield
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,5724,Left Defensive Midfield
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6873,Right Midfield
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6621,Left Midfield
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,5693,Right Center Forward
+18be6738-c0a2-46b0-be53-8b4ae8cdd8e3,6611,Left Center Forward
+9376faf9-bd7d-466a-961a-4c696016b237,6625,Goalkeeper
+9376faf9-bd7d-466a-961a-4c696016b237,6627,Right Back
+9376faf9-bd7d-466a-961a-4c696016b237,6634,Right Center Back
+9376faf9-bd7d-466a-961a-4c696016b237,6872,Left Center Back
+9376faf9-bd7d-466a-961a-4c696016b237,6619,Left Back
+9376faf9-bd7d-466a-961a-4c696016b237,6863,Right Defensive Midfield
+9376faf9-bd7d-466a-961a-4c696016b237,5724,Left Defensive Midfield
+9376faf9-bd7d-466a-961a-4c696016b237,6873,Right Midfield
+9376faf9-bd7d-466a-961a-4c696016b237,5693,Left Midfield
+9376faf9-bd7d-466a-961a-4c696016b237,6611,Right Center Forward
+9376faf9-bd7d-466a-961a-4c696016b237,6621,Left Center Forward
+0689a7b9-681a-4f71-aa1b-840527a53356,6625,Goalkeeper
+0689a7b9-681a-4f71-aa1b-840527a53356,6627,Right Back
+0689a7b9-681a-4f71-aa1b-840527a53356,6634,Right Center Back
+0689a7b9-681a-4f71-aa1b-840527a53356,6872,Left Center Back
+0689a7b9-681a-4f71-aa1b-840527a53356,6619,Left Back
+0689a7b9-681a-4f71-aa1b-840527a53356,6863,Right Defensive Midfield
+0689a7b9-681a-4f71-aa1b-840527a53356,6631,Left Defensive Midfield
+0689a7b9-681a-4f71-aa1b-840527a53356,6873,Right Midfield
+0689a7b9-681a-4f71-aa1b-840527a53356,5724,Left Midfield
+0689a7b9-681a-4f71-aa1b-840527a53356,5693,Right Center Forward
+0689a7b9-681a-4f71-aa1b-840527a53356,6621,Left Center Forward
+732cef70-061a-4390-8a27-3f094b4f24ea,6625,Goalkeeper
+732cef70-061a-4390-8a27-3f094b4f24ea,6634,Right Center Back
+732cef70-061a-4390-8a27-3f094b4f24ea,6872,Center Back
+732cef70-061a-4390-8a27-3f094b4f24ea,6635,Left Center Back
+732cef70-061a-4390-8a27-3f094b4f24ea,6627,Right Wing Back
+732cef70-061a-4390-8a27-3f094b4f24ea,6619,Left Wing Back
+732cef70-061a-4390-8a27-3f094b4f24ea,6863,Right Defensive Midfield
+732cef70-061a-4390-8a27-3f094b4f24ea,6631,Left Defensive Midfield
+732cef70-061a-4390-8a27-3f094b4f24ea,6873,Right Wing
+732cef70-061a-4390-8a27-3f094b4f24ea,5724,Left Wing
+732cef70-061a-4390-8a27-3f094b4f24ea,6630,Center Forward
+20a2a7ea-ebc4-4826-89a5-511859a72653,6698,Goalkeeper
+20a2a7ea-ebc4-4826-89a5-511859a72653,6710,Right Back
+20a2a7ea-ebc4-4826-89a5-511859a72653,6778,Right Center Back
+20a2a7ea-ebc4-4826-89a5-511859a72653,6709,Left Center Back
+20a2a7ea-ebc4-4826-89a5-511859a72653,6705,Left Back
+20a2a7ea-ebc4-4826-89a5-511859a72653,6775,Right Defensive Midfield
+20a2a7ea-ebc4-4826-89a5-511859a72653,6867,Left Defensive Midfield
+20a2a7ea-ebc4-4826-89a5-511859a72653,7105,Right Wing
+20a2a7ea-ebc4-4826-89a5-511859a72653,6701,Center Attacking Midfield
+20a2a7ea-ebc4-4826-89a5-511859a72653,5687,Left Wing
+20a2a7ea-ebc4-4826-89a5-511859a72653,6711,Center Forward
+936df112-0653-4be8-b697-ec78362d1799,20055,Goalkeeper
+936df112-0653-4be8-b697-ec78362d1799,6379,Right Back
+936df112-0653-4be8-b697-ec78362d1799,5213,Right Center Back
+936df112-0653-4be8-b697-ec78362d1799,5492,Left Center Back
+936df112-0653-4be8-b697-ec78362d1799,5211,Left Back
+936df112-0653-4be8-b697-ec78362d1799,5203,Center Defensive Midfield
+936df112-0653-4be8-b697-ec78362d1799,5470,Right Center Midfield
+936df112-0653-4be8-b697-ec78362d1799,5216,Left Center Midfield
+936df112-0653-4be8-b697-ec78362d1799,5542,Center Attacking Midfield
+936df112-0653-4be8-b697-ec78362d1799,5503,Right Center Forward
+936df112-0653-4be8-b697-ec78362d1799,5246,Left Center Forward
+8e6021e9-638e-4809-b839-29da4fa6d4e1,20055,Goalkeeper
+8e6021e9-638e-4809-b839-29da4fa6d4e1,6379,Right Back
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5213,Right Center Back
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5492,Left Center Back
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5211,Left Back
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5470,Right Defensive Midfield
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5203,Left Defensive Midfield
+8e6021e9-638e-4809-b839-29da4fa6d4e1,6400,Right Midfield
+8e6021e9-638e-4809-b839-29da4fa6d4e1,3501,Left Midfield
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5503,Right Center Forward
+8e6021e9-638e-4809-b839-29da4fa6d4e1,5246,Left Center Forward
+19728f09-ec0d-4636-a0a4-cad897e35a10,20055,Goalkeeper
+19728f09-ec0d-4636-a0a4-cad897e35a10,6374,Right Back
+19728f09-ec0d-4636-a0a4-cad897e35a10,5213,Right Center Back
+19728f09-ec0d-4636-a0a4-cad897e35a10,5492,Left Center Back
+19728f09-ec0d-4636-a0a4-cad897e35a10,5211,Left Back
+19728f09-ec0d-4636-a0a4-cad897e35a10,5470,Right Defensive Midfield
+19728f09-ec0d-4636-a0a4-cad897e35a10,5203,Left Defensive Midfield
+19728f09-ec0d-4636-a0a4-cad897e35a10,5477,Right Midfield
+19728f09-ec0d-4636-a0a4-cad897e35a10,3501,Left Midfield
+19728f09-ec0d-4636-a0a4-cad897e35a10,5503,Right Center Forward
+19728f09-ec0d-4636-a0a4-cad897e35a10,5246,Left Center Forward
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6785,Goalkeeper
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6887,Right Center Back
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6573,Center Back
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6572,Left Center Back
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6564,Right Wing Back
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6578,Left Wing Back
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6565,Right Defensive Midfield
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6570,Left Defensive Midfield
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6582,Right Wing
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,6567,Left Wing
+f8feb337-4d14-44e5-ab81-0e4a04e7f3fa,7578,Center Forward
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,20055,Goalkeeper
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,6374,Right Back
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5492,Right Center Back
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,6332,Left Center Back
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5211,Left Back
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5470,Right Defensive Midfield
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5203,Left Defensive Midfield
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5477,Right Midfield
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,3501,Left Midfield
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5503,Right Center Forward
+7d27772c-dcec-41e6-8f91-80544cb2f1e8,5246,Left Center Forward
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6785,Goalkeeper
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6887,Right Center Back
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6573,Center Back
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6572,Left Center Back
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6564,Right Wing Back
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,7577,Left Wing Back
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6888,Center Defensive Midfield
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6565,Right Center Midfield
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6570,Left Center Midfield
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,6582,Right Center Forward
+1c55bbaf-56f3-45ba-9057-8658cb5d08cf,7578,Left Center Forward
+128f2d96-2564-413b-878a-6d27ed72de62,20055,Goalkeeper
+128f2d96-2564-413b-878a-6d27ed72de62,6379,Right Back
+128f2d96-2564-413b-878a-6d27ed72de62,5492,Right Center Back
+128f2d96-2564-413b-878a-6d27ed72de62,6332,Left Center Back
+128f2d96-2564-413b-878a-6d27ed72de62,5211,Left Back
+128f2d96-2564-413b-878a-6d27ed72de62,5542,Center Defensive Midfield
+128f2d96-2564-413b-878a-6d27ed72de62,5477,Right Center Midfield
+128f2d96-2564-413b-878a-6d27ed72de62,3501,Left Center Midfield
+128f2d96-2564-413b-878a-6d27ed72de62,6374,Center Attacking Midfield
+128f2d96-2564-413b-878a-6d27ed72de62,5503,Right Center Forward
+128f2d96-2564-413b-878a-6d27ed72de62,5246,Left Center Forward
